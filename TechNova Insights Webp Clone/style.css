@@ -1,0 +1,161 @@
+body{
+    background-color: whitesmoke;
+}
+nav {
+    display: flex;
+    background-color: #1A1A2E;
+    padding:5px 120px;
+    height: 70px;
+    min-width: 1400px;
+    
+}
+.heading {
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode'
+    , 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    cursor: pointer;
+}
+html,
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.ul1 {
+    font-size: larger;
+    color: white;
+    list-style-type: none;
+    padding: 0px 300px;
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+
+}
+.herosection1 {
+    height: 90px;
+    padding: 0;
+    text-align: center;
+}
+.headerherosection{
+    color: white;
+    display: flex;
+    justify-content: center;
+    font-size: 12mm;
+}
+.blue{
+    background-color: #152341;
+    min-height:999;
+}
+.p1{
+    text-align: center;
+    color: white;
+    padding: 0;
+    font-size: 5mm;
+
+}
+.div1{
+    align-items: center;
+    background-color:aqua;
+    width:fit-content;
+    height:fit-content;
+    padding:1px 19px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin:50px auto;
+
+     
+}
+.p2{
+    font-size: 5mm;
+}
+.div2{
+    margin: 30px 40px;
+    background-color: whitesmoke;
+    display:flex;
+    vertical-align: top;
+    gap: 50px;
+
+    
+
+}
+.heading2{
+    font-size: 9mm;
+    display: flex;
+}
+.box1{
+    background-color:white;
+    padding-right: 0%;
+    width:300px;
+    border-radius: 10px;
+    height: 300px;
+    border-bottom: #22a2ff;
+    
+}
+.container {
+    border-radius: 20px;
+    background-color: white;
+    height: 1070px;
+    width: 900px;
+    box-shadow: rgb(0, 0, 0);
+    padding: 20px 45px;
+    
+}
+.paragraphs{
+    font-size:4.5mm;
+    
+}
+.p3{
+    text-align: center;
+    font-size: 4.5mm;
+    font-weight: bold;
+}
+.hr{
+    padding:15px;
+    
+}
+h2{
+    padding: 19px 25px;
+    margin:0;
+    padding-left: 35px;
+}
+.box2{
+    background-color: white;
+    width: 6.5cm;
+    height: 8.5cm;
+    border-radius: 10px;
+    padding: 13px 27px;
+    
+}
+.p4{
+    text-align:left;
+    font-size: 4.5mm;
+    font-weight: bold;
+    line-height: 24px;
+
+}
+.footer{
+    background-color: #1A1A2E;
+    min-width: 1400;
+    min-height:360px;
+    padding: 40px 60px;
+}
+th{
+    color: white;
+
+}
+td{
+    color: whitesmoke;
+}
+table{
+   align-self: center;
+   cursor: pointer;
+}
+.div-last{
+    padding:2cm 5cm;
+}
+.p-last{
+    color:gray;
+    text-align: center;
+}
